@@ -50,6 +50,7 @@ export interface Zone {
   bgGradient: [string, string];
   speedBonus: number;
   hasOscillation: boolean;
+  tutorialTip?: string;
 }
 
 export interface Skin {

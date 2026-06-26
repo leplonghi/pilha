@@ -1,12 +1,12 @@
 import { Skin, TrailEffect, Zone, Achievement } from '../types';
 
 export const ZONES: Zone[] = [
-  { name: 'NEON', themeColor: '#00F0FF', bgGradient: ['#0A0E1A', '#1A1B35'], speedBonus: 0, hasOscillation: false },
-  { name: 'PLASMA', themeColor: '#FF0055', bgGradient: ['#1A0A1E', '#351A2E'], speedBonus: 0.5, hasOscillation: false },
-  { name: 'LAVA', themeColor: '#FF7700', bgGradient: ['#1A0A0A', '#3A1510'], speedBonus: 1.0, hasOscillation: true },
-  { name: 'TÓXICO', themeColor: '#00FF66', bgGradient: ['#081A0E', '#12351F'], speedBonus: 1.5, hasOscillation: true },
-  { name: 'PERIGO', themeColor: '#FFE600', bgGradient: ['#1A180A', '#353012'], speedBonus: 2.0, hasOscillation: true },
-  { name: 'LENDA', themeColor: '#B600FF', bgGradient: ['#14081A', '#2E1038'], speedBonus: 2.6, hasOscillation: true }
+  { name: 'NEON', themeColor: '#00F0FF', bgGradient: ['#0A0E1A', '#1A1B35'], speedBonus: 0, hasOscillation: false, tutorialTip: 'Bem-vindo ao topo! Toque no momento exato em que o bloco alinhar para ganhar Combo Perfeito (x2, x4, x8...) e ativar a Febre Neon!' },
+  { name: 'PLASMA', themeColor: '#FF0055', bgGradient: ['#1A0A1E', '#351A2E'], speedBonus: 0.5, hasOscillation: false, tutorialTip: 'Velocidade aumentada (+0.5x)! Os blocos deslizam com mais pressão. Mantenha o foco e antecipe o ponto de corte!' },
+  { name: 'LAVA', themeColor: '#FF7700', bgGradient: ['#1A0A0A', '#3A1510'], speedBonus: 1.0, hasOscillation: true, tutorialTip: 'Ventos térmicos ativaram a Oscilação! Os blocos agora inclinam enquanto caem. Alinhe o centro de gravidade com cuidado!' },
+  { name: 'TÓXICO', themeColor: '#00FF66', bgGradient: ['#081A0E', '#12351F'], speedBonus: 1.5, hasOscillation: true, tutorialTip: 'Ambiente radioativo! Velocidade e inclinação extremas. Ative poderes como Câmera Lenta ou Turbo para estabilizar a torre!' },
+  { name: 'PERIGO', themeColor: '#FFE600', bgGradient: ['#1A180A', '#353012'], speedBonus: 2.0, hasOscillation: true, tutorialTip: 'Velocidade crítica (+2.0x)! A janela de acerto perfeito estreitou. Use o poder Sombra para ver o encaixe ideal!' },
+  { name: 'LENDA', themeColor: '#B600FF', bgGradient: ['#14081A', '#2E1038'], speedBonus: 2.6, hasOscillation: true, tutorialTip: 'A Zona Suprema! Apenas deuses do fliperama empilham aqui. Os reflexos cibernéticos serão testados ao limite!' }
 ];
 
 export const SKINS: Skin[] = [

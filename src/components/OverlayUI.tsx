@@ -48,6 +48,8 @@ export const OverlayUI: React.FC<OverlayUIProps> = ({
       case 'laser': return <Target className="w-5 h-5 text-rose-400 animate-pulse" />;
       case 'align': return <AlignCenter className="w-5 h-5 text-purple-400" />;
       case 'midas': return <Coins className="w-5 h-5 text-amber-300 animate-spin" />;
+      case 'turbo': return <Wind className="w-5 h-5 text-cyan-400 animate-bounce" />;
+      case 'sombra': return <Eye className="w-5 h-5 text-emerald-300" />;
     }
   };
 
@@ -62,6 +64,8 @@ export const OverlayUI: React.FC<OverlayUIProps> = ({
       case 'laser': return 'Guia Laser';
       case 'align': return 'Alinhador Central';
       case 'midas': return 'Toque de Midas';
+      case 'turbo': return 'Turbo -30% Queda';
+      case 'sombra': return 'Guia Sombra';
     }
   };
 
