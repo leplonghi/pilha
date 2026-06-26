@@ -1,0 +1,34 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper de autenticação
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return isAuthenticated() && request.auth.uid == uid;
+    }
+
+    // Regras para Coleção de Usuários
+    match /users/{userId} {
+      allow read: if isAuthenticated();
+      allow create, update: if isOwner(userId);
+    }
+
+    // Regras para Coleção de Placar (Scores)
+    match /scores/{scoreId} {
+      allow read: if true; // Leitura pública para exibir leaderboard
+      allow create: if isAuthenticated() && request.resource.data.uid == request.auth.uid;
+      allow update, delete: if false; // Scores são imutáveis
+    }
+
+    // Regras para Desafios de Amigo (Challenges)
+    match /challenges/{challengeId} {
+      allow read: if true;
+      allow create: if isAuthenticated() && request.resource.data.creatorUid == request.auth.uid;
+      allow delete: if false;
+    }
+  }
+}

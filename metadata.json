@@ -1,0 +1,7 @@
+{
+  "name": "PILHA",
+  "description": "Jogo arcade de empilhar blocos mobile-first com combos, poderes, desafios diários e ranking online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

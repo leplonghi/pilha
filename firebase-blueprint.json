@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "User",
+      "description": "Perfil e progresso do jogador de PILHA",
+      "collection": "users",
+      "properties": {
+        "uid": { "type": "string", "description": "ID do usuário no Firebase Auth" },
+        "displayName": { "type": "string", "description": "Nome de exibição" },
+        "photoURL": { "type": "string", "description": "Avatar do usuário" },
+        "coins": { "type": "number", "description": "Moedas ganhas jogando" },
+        "highScoreClassic": { "type": "number", "description": "Melhor pontuação no modo clássico" },
+        "dailyStreak": { "type": "number", "description": "Sequência de dias jogados" },
+        "lastPlayedDate": { "type": "string", "description": "Data da última partida diária YYYY-MM-DD" },
+        "unlockedSkins": { "type": "array", "description": "IDs das peles de bloco desbloqueadas" },
+        "equippedSkin": { "type": "string", "description": "Skin equipada atualmente" },
+        "unlockedTrails": { "type": "array", "description": "IDs de efeitos de rasto desbloqueados" },
+        "equippedTrail": { "type": "string", "description": "Rastro equipado atualmente" }
+      }
+    },
+    {
+      "name": "Score",
+      "description": "Entrada de pontuação no ranking online",
+      "collection": "scores",
+      "properties": {
+        "uid": { "type": "string", "description": "ID do jogador" },
+        "displayName": { "type": "string", "description": "Nome do jogador" },
+        "photoURL": { "type": "string", "description": "Avatar" },
+        "score": { "type": "number", "description": "Altura atingida" },
+        "mode": { "type": "string", "description": "Modo de jogo (classic, daily, lightning, survival)" },
+        "seed": { "type": "string", "description": "Semente da partida para partidas diárias ou desafios" },
+        "timestamp": { "type": "number", "description": "Timestamp de quando a marca foi feita" }
+      }
+    },
+    {
+      "name": "Challenge",
+      "description": "Desafio assíncrono mandado para amigos",
+      "collection": "challenges",
+      "properties": {
+        "creatorUid": { "type": "string", "description": "UID de quem criou o desafio" },
+        "creatorName": { "type": "string", "description": "Nome de quem criou" },
+        "creatorScore": { "type": "number", "description": "Pontuação a ser batida" },
+        "seed": { "type": "string", "description": "Semente determinística da partida" },
+        "mode": { "type": "string", "description": "Modo da partida" },
+        "createdAt": { "type": "number", "description": "Timestamp de criação" }
+      }
+    }
+  ]
+}
