@@ -1,23 +1,23 @@
 import { Skin, TrailEffect, Zone, Achievement } from '../types';
 
 export const ZONES: Zone[] = [
-  { name: 'NEON', themeColor: '#00F0FF', bgGradient: ['#0A0E1A', '#1A1B35'], speedBonus: 0, hasOscillation: false, tutorialTip: 'Bem-vindo ao topo! Toque no momento exato em que o bloco alinhar para ganhar Combo Perfeito (x2, x4, x8...) e ativar a Febre Neon!' },
-  { name: 'PLASMA', themeColor: '#FF0055', bgGradient: ['#1A0A1E', '#351A2E'], speedBonus: 0.5, hasOscillation: false, tutorialTip: 'Velocidade aumentada (+0.5x)! Os blocos deslizam com mais pressão. Mantenha o foco e antecipe o ponto de corte!' },
-  { name: 'LAVA', themeColor: '#FF7700', bgGradient: ['#1A0A0A', '#3A1510'], speedBonus: 1.0, hasOscillation: true, tutorialTip: 'Ventos térmicos ativaram a Oscilação! Os blocos agora inclinam enquanto caem. Alinhe o centro de gravidade com cuidado!' },
-  { name: 'TÓXICO', themeColor: '#00FF66', bgGradient: ['#081A0E', '#12351F'], speedBonus: 1.5, hasOscillation: true, tutorialTip: 'Ambiente radioativo! Velocidade e inclinação extremas. Ative poderes como Câmera Lenta ou Turbo para estabilizar a torre!' },
-  { name: 'PERIGO', themeColor: '#FFE600', bgGradient: ['#1A180A', '#353012'], speedBonus: 2.0, hasOscillation: true, tutorialTip: 'Velocidade crítica (+2.0x)! A janela de acerto perfeito estreitou. Use o poder Sombra para ver o encaixe ideal!' },
-  { name: 'LENDA', themeColor: '#B600FF', bgGradient: ['#14081A', '#2E1038'], speedBonus: 2.6, hasOscillation: true, tutorialTip: 'A Zona Suprema! Apenas deuses do fliperama empilham aqui. Os reflexos cibernéticos serão testados ao limite!' }
+  { name: 'CONCRETO', themeColor: '#94a3b8', bgGradient: ['#0d0f12', '#181b20'], speedBonus: 0, hasOscillation: false, tutorialTip: 'Fundação Estrutural: Toque no exato alinhamento geométrico para encaixe perfeito. Seqüências perfeitas multiplicam a pontuação.' },
+  { name: 'TITÂNIO', themeColor: '#38bdf8', bgGradient: ['#0f141d', '#1e293b'], speedBonus: 0.4, hasOscillation: false, tutorialTip: 'Estrutura Metálica (+0.4x): A velocidade de deslocamento horizontal aumenta. Mantenha a simetria de carga para evitar colapso.' },
+  { name: 'ÔNYX', themeColor: '#f43f5e', bgGradient: ['#140b10', '#2a1219'], speedBonus: 0.8, hasOscillation: true, tutorialTip: 'Tensão Dinâmica: Forças eólicas provocam oscilação pendular nos blocos. Alinhe o centro de gravidade no ápice do movimento.' },
+  { name: 'LATÃO', themeColor: '#fbbf24', bgGradient: ['#14120b', '#2a2412'], speedBonus: 1.3, hasOscillation: true, tutorialTip: 'Liga Nobre (+1.3x): Janela de corte milimétrica. Utilize Câmera Lenta ou Alinhador para manter o prumo da torre.' },
+  { name: 'COBRE', themeColor: '#fb923c', bgGradient: ['#16100b', '#301d10'], speedBonus: 1.8, hasOscillation: true, tutorialTip: 'Patina Estrutural (+1.8x): Inércia crítica. O Guia Sombra projeta a tolerância estrutural exata antes do toque.' },
+  { name: 'MÁRMORE', themeColor: '#a855f7', bgGradient: ['#110d16', '#22182c'], speedBonus: 2.4, hasOscillation: true, tutorialTip: 'Ápice Monolítico: O limite da engenharia humana. Precisão absoluta exigida para desafiar a gravidade.' }
 ];
 
 export const SKINS: Skin[] = [
-  { id: 'default', name: 'Arcade Padrão', price: 0, color: '#00F0FF', borderColor: '#FFFFFF', pattern: 'solid', unlockedByDefault: true },
-  { id: 'neon_cyan', name: 'Neon Ciano', price: 0, color: '#00FFFF', borderColor: '#0088FF', pattern: 'neon', unlockedByDefault: true },
-  { id: 'cyber', name: 'Cyber Magenta', price: 0, color: '#FF00AA', borderColor: '#FFAAFF', pattern: 'solid', unlockedByDefault: true },
-  { id: 'gold', name: 'Tijolo de Ouro 👑', price: 250, color: '#FFD700', borderColor: '#FFF8DC', pattern: 'gold' },
-  { id: 'matrix', name: 'Hacker Matrix 💻', price: 180, color: '#00FF44', borderColor: '#003311', pattern: 'matrix' },
-  { id: 'fire', name: 'Chama Infernal 🔥', price: 300, color: '#FF3300', borderColor: '#FFCC00', pattern: 'fire' },
-  { id: 'rainbow', name: 'Prisma Arco-Íris 🌈', price: 450, color: '#EE82EE', borderColor: '#00FFFF', pattern: 'rainbow' },
-  { id: 'dark_matter', name: 'Matéria Escura 🌌', price: 500, color: '#221133', borderColor: '#AA00FF', pattern: 'solid' }
+  { id: 'default', name: 'Concreto Aparente', price: 0, color: '#94a3b8', borderColor: '#f8fafc', pattern: 'solid', unlockedByDefault: true },
+  { id: 'neon_cyan', name: 'Aço Escovado', price: 0, color: '#38bdf8', borderColor: '#bae6fd', pattern: 'neon', unlockedByDefault: true },
+  { id: 'cyber', name: 'Ônyx Polido', price: 0, color: '#f43f5e', borderColor: '#fecdd3', pattern: 'solid', unlockedByDefault: true },
+  { id: 'gold', name: 'Latão Imperial 🏛️', price: 250, color: '#fbbf24', borderColor: '#fef3c7', pattern: 'gold' },
+  { id: 'matrix', name: 'Mármore de Carrara 🗿', price: 180, color: '#e2e8f0', borderColor: '#ffffff', pattern: 'matrix' },
+  { id: 'fire', name: 'Cobre Corten 🧱', price: 300, color: '#ea580c', borderColor: '#ffedd5', pattern: 'fire' },
+  { id: 'rainbow', name: 'Vidro Estrutural 💎', price: 450, color: '#a855f7', borderColor: '#f3e8ff', pattern: 'rainbow' },
+  { id: 'dark_matter', name: 'Grafite Puro 📐', price: 500, color: '#334155', borderColor: '#cbd5e1', pattern: 'solid' }
 ];
 
 export const TRAILS: TrailEffect[] = [
